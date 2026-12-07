@@ -16,7 +16,7 @@ jobs:
         with:
           gradle-version: 8.9
       - name: index
-        run: index-index.html
+        run: index.html
       - name: Build
         working-directory: project
         run: gradle assembleDebug
